@@ -1,0 +1,193 @@
+*{
+    padding:0px;
+    margin: 0px;
+    box-sizing: border-box;
+    text-decoration: none;
+    transition: .2s linear;
+}
+
+body header{
+ position: fixed;
+ top: 0;
+ right: 0;
+ left: 0;
+ display: flex;
+ align-items: center;
+ justify-content: space-between;
+ padding: 2rem 9%;
+ background-color: black;   
+ z-index: 2;
+}
+
+header a.logo img{
+    height: 6rem;
+}
+
+header nav.navbar{
+    height: 2.9vh;
+}
+nav.navbar div#close{
+    position: absolute;
+    top: 5rem;
+    right: 2rem;
+    color: white;
+    cursor: pointer;
+    display: none; 
+    font-size: 2.5rem;
+}
+
+nav.navbar a.navitem{
+    color: white;
+    font-size: 2rem;
+    margin-right: 2rem;
+    text-transform: capitalize;
+}
+
+header div#menu{
+    color: white;
+    cursor: pointer;
+    font-size: 2.5rem;
+    display: none;
+}
+
+nav.navbar a.navitem:hover{
+    color: #d3ad7f;
+}
+
+body section.home{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1.5rem;
+    justify-content: center;
+    align-items: center;
+    background-color: gray;
+    min-height: 100vh;
+}
+
+section.home div.content{
+    padding-top: 5rem;
+    flex: 1 1 40rem;
+}
+
+section.home div.content h1.title{
+color: white;
+text-transform: uppercase;
+}
+
+section.home div.content h1.title span{
+    text-transform: uppercase;
+    color: #d3ad7f;
+}
+
+section.home div.content p{
+    font-size: 2rem;
+    color: white;
+    padding: 1rem 0rem;
+    line-height: 1.8;
+}
+
+section.home div.content a.Btn{
+    background-color: #d3ad7f;
+    color: white;
+    padding: 0.9rem 3rem;
+    border-radius: 5px;
+    font-size: 23px;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-style: italic;
+    cursor: pointer;
+}
+
+section.home div.image{
+    flex: 1 1 40rem;
+}
+
+section.home div.image img{
+    width: 100%;
+    border-radius: 5px;
+}
+
+body footer{
+    background-color: white;
+}
+
+body footer p{
+    text-align: center;
+    height: 50px;
+    line-height: 50px;
+}
+
+html{
+    font-size: 62.5%;
+}
+
+@media(max-width:991px){
+    html{
+       font-size:55%;
+    }
+
+    body header{
+        padding: 2rem;
+    }
+
+    section.home{
+        padding: 2rem;
+    }
+}
+
+@media(max-width:768px){
+   header div#menu{
+        display: inline-block;
+    }
+
+    header nav.navbar{
+        position: fixed;
+        top: 0;
+        right: -105%;
+        width: 30rem;
+        background-color: rgba( 255, 255, 255, 0.2);
+        height: 100vh;
+        display: flex;
+        justify-content: center;
+        transition: 0.5s;
+        backdrop-filter: blur(50px);
+        flex-flow:column;
+        z-index: 1000;
+    }
+
+    header nav.navbar.active{
+        right: 0;
+    }
+
+    nav.navbar div#close{
+        display: block;
+    }
+
+    nav.navbar a.navitem{
+        padding: 1rem 0rem;
+        display: block;
+        text-align: center;
+        font-size: 3rem;
+    }
+
+    section.home div.content{
+        padding: 9.5rem;
+    }
+
+    section.home div.content h1.title{
+         font-size: 4rem;
+    }
+
+    section.home div.content p{
+        font-size: 1.6rem;
+    }
+
+    section.home div.image{
+        width: 365px;
+    }
+}
+
+@media(max-width:450px){
+    html{
+       font-size:50%;
+    }
+}
